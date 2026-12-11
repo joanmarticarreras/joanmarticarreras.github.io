@@ -10,7 +10,7 @@ job_title: "R&D Senior Scientist and Innovation Manager"
 employer: "Nano1Health"
 # Other spellings of the name, so search engines and AI tools link them to this page.
 alternate_names: ["Joan Martí Carreras", "Joan Martí i Carreras", "Joan Marti-Carreras", "Joan Marti Carreras"]
-knows_about: ["qPCR assay design", "Molecular diagnostics", "Next-generation sequencing", "Oxford Nanopore sequencing", "Bioinformatics", "Microbial genomics", "Viral genomics", "Microbiome", "Antimicrobial resistance", "Veterinary diagnostics", "Nextflow", "Cloud computing", "Machine learning", "Large language models", "AI agents", "R&D project management", "Business development", "Technology licensing"]
+knows_about: ["qPCR assay design", "Direct qPCR", "Drug resistance biomarkers", "Canine leishmaniosis", "Laboratory set-up", "Process improvement", "AI transformation", "Agent skills and LLM tools", "Technology scouting", "Biotech due diligence", "Molecular diagnostics", "Next-generation sequencing", "Oxford Nanopore sequencing", "Bioinformatics", "Microbial genomics", "Viral genomics", "Microbiome", "Antimicrobial resistance", "Veterinary diagnostics", "Nextflow", "Cloud computing", "Machine learning", "Large language models", "AI agents", "R&D project management", "Business development", "Technology licensing"]
 location: "Barcelona, Spain"
 photo: "/images/profile.jpg"
 banner: "/images/banner.jpg"
@@ -71,3 +71,38 @@ bring:
   - skill: "qPCR assay development"
     metric: "3"
     detail: "diagnostic biomarker sets (1 licensed, 1 in early-market validation)"
+
+# ---- Used only in /llms.txt and structured data (not shown on the page) ----
+
+expertise:
+  - area: "Molecular diagnostics"
+    items: "qPCR assay design (primers, probes, control genes, synthetic templates), direct qPCR on clinical samples, drug-resistance and pathogenicity biomarkers, point-of-care genetic testing concepts"
+  - area: "Sequencing and genomics"
+    items: "Illumina and Oxford Nanopore sequencing, GPU basecalling (Guppy, Dorado; 5mC, 5hmC), microbial and viral genomics, phylogenomics, microbiome and metagenomics, antimicrobial resistance"
+  - area: "Bioinformatics and data"
+    items: "Nextflow pipelines, Docker, AWS cloud and HPC, Python, R and Bash, NCBI and GISAID data, biostatistics"
+  - area: "Applied AI"
+    items: "LLM agents and workflow automation for literature, patent and lead scouting, report drafting and quality review; building agent skills, tools and knowledge bases; classical ML classifiers (HMM, Random Forest)"
+  - area: "Operations and innovation"
+    items: "laboratory set-up, service workflow re-engineering, KPI tracking, R&D project management (scoping, budgeting, delivery), quality procedures oriented to ISO 9001, public R&D funding (national and EU)"
+  - area: "Business development"
+    items: "technology and patent scouting, in- and out-licensing negotiation, biotech due diligence for investors, client engagement and quotation"
+
+sectors: "veterinary diagnostics and animal health, human health, biotech, pharma, food and cosmetics"
+
+applications: "drug resistance in canine leishmaniosis, drug sensitivity in canine mast cell tumours, microbiome services, SARS-CoV-2 genomic surveillance, herpesvirus and polyomavirus genomics, Leishmania epidemiology"
+
+contact_about:
+  - "Senior roles in R&D, innovation, operations or business development in life sciences"
+  - "Expert evaluation and due diligence of biotech and diagnostics technologies"
+  - "Invited lectures, talks and panels on genomics, molecular diagnostics and AI in R&D"
+  - "Scientific and R&D collaborations; sequencing, qPCR and bioinformatics projects are handled through Nano1Health"
+
+# Verified in PubMed (DOIs checked 09/12/2026).
+publications:
+  - { year: 2026, title: "Direct quantitative PCR detects genetic biomarkers of antileishmanial drug resistance in clinical samples from dogs with leishmaniosis", journal: "BMC Veterinary Research", doi: "10.1186/s12917-026-05686-3" }
+  - { year: 2025, title: "Effects of meglumine antimoniate and allopurinol treatment on the fecal microbiome profile in dogs with leishmaniosis", journal: "Animal Microbiome", doi: "10.1186/s42523-025-00447-3" }
+  - { year: 2025, title: "Leishmania tarentolae and Leishmania infantum in geckos from Mallorca Island, Spain", journal: "International Journal for Parasitology: Parasites and Wildlife", doi: "10.1016/j.ijppaw.2025.101138" }
+  - { year: 2023, title: "Real-time genomics for One Health", journal: "Molecular Systems Biology", doi: "10.15252/msb.202311686" }
+  - { year: 2022, title: "Identification of Leishmania infantum epidemiology, drug resistance and pathogenicity biomarkers with Nanopore sequencing", journal: "Microorganisms", doi: "10.3390/microorganisms10112256" }
+  - { year: 2020, title: "BKTyper: free online tool for polyoma BK virus VP1 and NCCR typing", journal: "Viruses", doi: "10.3390/v12080837" }
