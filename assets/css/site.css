@@ -76,7 +76,7 @@ section p { margin: 0; }
 
 .stats {
   list-style: none; padding: 0; margin: 1rem 0 0;
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem;
 }
 .stats li {
   background: var(--card);
@@ -87,6 +87,21 @@ section p { margin: 0; }
 }
 .stats strong { display: block; font-size: 1.5rem; color: var(--accent); }
 .stats span { font-size: .8rem; color: var(--muted); line-height: 1.3; display: block; }
+
+.chain {
+  list-style: none; padding: 0; margin: 1rem 0 0;
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: .6rem;
+}
+.chain li {
+  display: flex; flex-direction: column; gap: .15rem;
+  padding: .8rem 1rem;
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+.chain .stage { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--accent); font-weight: 700; }
+.chain strong { font-size: .98rem; }
+.chain .desc { font-size: .88rem; color: var(--muted); line-height: 1.4; }
 
 /* Link cards */
 .links { display: flex; flex-direction: column; gap: .65rem; margin-top: 2.25rem; }
@@ -126,6 +141,6 @@ footer { text-align: center; color: var(--muted); font-size: .8rem; margin-top: 
 .notfound { padding: 6rem 1.25rem; text-align: center; }
 
 @media (max-width: 520px) {
-  .stats { grid-template-columns: repeat(2, 1fr); }
+  .chain { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { .link { transition: none; } }

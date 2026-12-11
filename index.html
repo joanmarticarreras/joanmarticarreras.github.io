@@ -33,6 +33,9 @@ redirect_from:
   <section aria-labelledby="stand">
     <h2 id="stand">Where I stand</h2>
     <p>{{ p.standing }}</p>
+    <ol class="chain">
+      {% for h in p.hats %}<li><span class="stage">{{ forloop.index }} · {{ h.stage }}</span><strong>{{ h.title }}</strong><span class="desc">{{ h.text }}</span></li>{% endfor %}
+    </ol>
     <ul class="stats">
       {% for s in p.stats %}<li><strong>{{ s.value }}</strong><span>{{ s.label }}</span></li>{% endfor %}
     </ul>

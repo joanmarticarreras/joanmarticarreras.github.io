@@ -24,12 +24,25 @@ offer:
   - "Licensing, due diligence and business development"
 
 standing: >-
-  Senior scientist and innovation manager in veterinary diagnostics and genomics, panel
-  expert for the investment platform Capital Cell, and formerly part of the team behind
-  Belgium's SARS-CoV-2 sequencing reference laboratory (KU Leuven).
+  I work at the interface between science and business in the life sciences value chain,
+  taking nucleic acid-based technologies from the lab and the data to products, client
+  projects and deals. Depending on the project, I wear one or several of these hats:
+
+hats:
+  - stage: "Lab"
+    title: "Scientist"
+    text: "Design of NGS and qPCR applications and the genomics behind them."
+  - stage: "Data"
+    title: "Bioinformatician"
+    text: "Pipelines, cloud infrastructure and ML/AI tools that turn data into results."
+  - stage: "Product"
+    title: "Innovation and project manager"
+    text: "Scoping, budgeting and delivery of R&D projects; translation of biomarkers into products."
+  - stage: "Market"
+    title: "Business developer and evaluator"
+    text: "Technology scouting, licensing negotiation and assessment of biotech assets for investors."
 
 stats:
-  - { value: "29", label: "peer-reviewed articles" }
   - { value: "25+", label: "client R&D projects delivered" }
   - { value: "3", label: "diagnostic biomarker sets (1 licensed)" }
   - { value: "12+", label: "years in research" }   # since 02/2014
