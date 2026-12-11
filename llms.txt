@@ -27,10 +27,6 @@ Sectors: {{ p.sectors }}.
 
 Application areas: {{ p.applications }}.
 
-## Contact me about
-{% for c in p.contact_about %}
-- {{ c }}{% endfor %}
-
 ## Selected publications
 {% for pub in p.publications %}
 - {{ pub.title }}. {{ pub.journal }}, {{ pub.year }}. https://doi.org/{{ pub.doi }}{% endfor %}

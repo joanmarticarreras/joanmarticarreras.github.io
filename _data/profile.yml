@@ -10,7 +10,7 @@ job_title: "R&D Senior Scientist and Innovation Manager"
 employer: "Nano1Health"
 # Other spellings of the name, so search engines and AI tools link them to this page.
 alternate_names: ["Joan Martí Carreras", "Joan Martí i Carreras", "Joan Marti-Carreras", "Joan Marti Carreras"]
-knows_about: ["qPCR assay design", "Direct qPCR", "Drug resistance biomarkers", "Canine leishmaniosis", "Laboratory set-up", "Process improvement", "AI transformation", "Agent skills and LLM tools", "Technology scouting", "Biotech due diligence", "Molecular diagnostics", "Next-generation sequencing", "Oxford Nanopore sequencing", "Bioinformatics", "Microbial genomics", "Viral genomics", "Microbiome", "Antimicrobial resistance", "Veterinary diagnostics", "Nextflow", "Cloud computing", "Machine learning", "Large language models", "AI agents", "R&D project management", "Business development", "Technology licensing"]
+knows_about: ["qPCR assay design", "Direct qPCR", "Drug resistance biomarkers", "Canine leishmaniosis", "Laboratory set-up", "Process improvement", "AI transformation", "Agent skills and LLM tools", "Technology scouting", "Biotech due diligence", "Molecular diagnostics", "Next-generation sequencing", "Oxford Nanopore sequencing", "Bioinformatics", "Microbial genomics", "Viral genomics", "Microbiome", "Probiotics", "Biologics", "Immunology", "Antimicrobial resistance", "Veterinary diagnostics", "Nextflow", "Cloud computing", "Machine learning", "Large language models", "AI agents", "R&D project management", "Business development", "Technology licensing"]
 location: "Barcelona, Spain"
 photo: "/images/profile.jpg"
 banner: "/images/banner.jpg"
@@ -79,6 +79,8 @@ expertise:
     items: "qPCR assay design (primers, probes, control genes, synthetic templates), direct qPCR on clinical samples, drug-resistance and pathogenicity biomarkers, point-of-care genetic testing concepts"
   - area: "Sequencing and genomics"
     items: "Illumina and Oxford Nanopore sequencing, GPU basecalling (Guppy, Dorado; 5mC, 5hmC), microbial and viral genomics, phylogenomics, microbiome and metagenomics, antimicrobial resistance"
+  - area: "Microbiology, immunology and biologics"
+    items: "viruses, bacteria, yeast and fungi, and parasites; immunology; probiotics and microbiome-based products; biologics; high-containment work (BSL1-3)"
   - area: "Bioinformatics and data"
     items: "Nextflow pipelines, Docker, AWS cloud and HPC, Python, R and Bash, NCBI and GISAID data, biostatistics"
   - area: "Applied AI"
@@ -91,12 +93,6 @@ expertise:
 sectors: "veterinary diagnostics and animal health, human health, biotech, pharma, food and cosmetics"
 
 applications: "drug resistance in canine leishmaniosis, drug sensitivity in canine mast cell tumours, microbiome services, SARS-CoV-2 genomic surveillance, herpesvirus and polyomavirus genomics, Leishmania epidemiology"
-
-contact_about:
-  - "Senior roles in R&D, innovation, operations or business development in life sciences"
-  - "Expert evaluation and due diligence of biotech and diagnostics technologies"
-  - "Invited lectures, talks and panels on genomics, molecular diagnostics and AI in R&D"
-  - "Scientific and R&D collaborations; sequencing, qPCR and bioinformatics projects are handled through Nano1Health"
 
 # Verified in PubMed (DOIs checked 09/12/2026).
 publications:
