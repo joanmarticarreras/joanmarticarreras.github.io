@@ -4,7 +4,7 @@
 
 name: "Joan Martí-Carreras"
 postnominals: "PhD, MBA"   # MBA: show only once the degree is awarded
-headline: "Molecular diagnostics, genomics and bioinformatics · AI-augmented R&D in life sciences"
+headline: "R&D, innovation and business development in life sciences · Molecular diagnostics, genomics and AI"
 role: "R&D Senior Scientist and Innovation Manager · Nano1Health"
 job_title: "R&D Senior Scientist and Innovation Manager"
 employer: "Nano1Health"
@@ -23,30 +23,42 @@ links:
   - { badge: "</>", title: "GitHub", url: "https://github.com/joanmarticarreras" }
 
 standing: >-
-  Scientist and bioinformatician (PhD in microbiology) working where science and business
-  meet in the life sciences value chain. I take nucleic acid-based technologies from the
-  lab and the data to products, client projects and deals, with AI tools built into my
-  daily work. Depending on the project, I wear one or several of these hats:
+  R&D and innovation professional with a scientific background (PhD in microbiology), working
+  where business and science meet in the life sciences value chain. I turn market needs,
+  client projects and deals into nucleic acid-based solutions built in the lab and the data,
+  with AI tools in my daily work. Depending on the project, I wear one or several of these hats:
 
 hats:
-  - stage: "Lab"
-    title: "Scientist"
-    text: "qPCR and NGS applications for diagnostics, microbial and viral genomics, microbiome and AMR."
-  - stage: "Data & AI"
-    title: "Bioinformatician and AI practitioner"
-    text: "Pipelines, cloud infrastructure, ML classifiers, LLM agents and AI resources (skills, tools, knowledge bases) that turn data into results."
-  - stage: "Product"
-    title: "Innovation and project manager"
-    text: "Scoping, budgeting and delivery of R&D projects; translation of biomarkers into products."
   - stage: "Market"
     title: "Business developer and evaluator"
     text: "Technology scouting, licensing negotiation and assessment of biotech assets for investors."
+  - stage: "Product"
+    title: "Innovation and project manager"
+    text: "Scoping, budgeting and delivery of R&D projects; translation of biomarkers into products."
+  - stage: "Data & AI"
+    title: "Bioinformatician and AI practitioner"
+    text: "Pipelines, cloud infrastructure, ML classifiers, LLM agents and AI resources (skills, tools, knowledge bases) that turn data into results."
+  - stage: "Lab"
+    title: "Scientist"
+    text: "qPCR and NGS applications for diagnostics, microbial and viral genomics, microbiome and AMR."
 
 # Each card: a skill and the figure that backs it (figures from the 2026 CVs).
 bring:
-  - skill: "qPCR assay development"
+  - skill: "Business development"
     metric: "3"
-    detail: "diagnostic biomarker sets (1 licensed, 1 in early-market validation)"
+    detail: "biotech companies assessed in due diligence; licensing negotiation"
+  - skill: "Stakeholder value"
+    metric: "4"
+    detail: "publicly funded initiatives coordinated (national and EU) with partners and funders"
+  - skill: "R&D projects"
+    metric: "25+"
+    detail: "client R&D projects delivered end to end, from design to billing"
+  - skill: "Process improvement and transformation through AI"
+    metric: "−46%"
+    detail: "lead time and −22.8% operational costs in a re-engineered service workflow"
+  - skill: "AI resource-building"
+    metric: "Daily"
+    detail: "use of LLM agents; building agent skills, tools and knowledge bases for R&D and business teams"
   - skill: "Laboratory set-up and operations"
     metric: "1"
     detail: "molecular biology laboratory designed and built from scratch; BSL1-3 trained"
@@ -56,18 +68,6 @@ bring:
   - skill: "Data analytics"
     metric: ">7,000"
     detail: "viral genomes in variant analysis for Belgian SARS-CoV-2 surveillance"
-  - skill: "Process improvement and transformation through AI"
-    metric: "−46%"
-    detail: "lead time and −22.8% operational costs in a re-engineered service workflow"
-  - skill: "AI resource-building"
-    metric: "Daily"
-    detail: "use of LLM agents; building agent skills, tools and knowledge bases for R&D and business teams"
-  - skill: "Stakeholder value"
-    metric: "4"
-    detail: "publicly funded initiatives coordinated (national and EU) with partners and funders"
-  - skill: "R&D projects"
-    metric: "25+"
-    detail: "client R&D projects delivered end to end, from design to billing"
-  - skill: "Business development"
+  - skill: "qPCR assay development"
     metric: "3"
-    detail: "biotech companies assessed in due diligence; licensing negotiation"
+    detail: "diagnostic biomarker sets (1 licensed, 1 in early-market validation)"
