@@ -1,8 +1,13 @@
 title: "Joan Martí-Carreras"
-description: "R&D senior scientist and innovation manager in molecular diagnostics, genomics and bioinformatics, based in Barcelona."
+tagline: "R&D, innovation and business development in life sciences"
+description: "Joan Martí-Carreras, PhD, MBA. R&D senior scientist and innovation manager: business development, R&D projects and AI-driven process improvement in life sciences, with expertise in molecular diagnostics (qPCR, NGS), genomics and bioinformatics. Barcelona, Spain."
 url: "https://joanmarticarreras.github.io"
 baseurl: ""
 lang: en
+
+# Search engine verification codes (HTML tag method). Paste only the content="..." value.
+google_site_verification: ""
+bing_site_verification: ""
 
 plugins:
   - jekyll-sitemap

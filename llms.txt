@@ -1,0 +1,31 @@
+---
+layout: null
+sitemap: false
+---
+{%- assign p = site.data.profile -%}
+# {{ p.name }}, {{ p.postnominals }}
+
+> {{ p.job_title }} at {{ p.employer }} ({{ p.location }}). {{ site.tagline }}.
+
+Also written as: {{ p.alternate_names | join: "; " }}.
+
+## Where I stand
+
+{{ p.standing }}
+{% for h in p.hats %}
+- {{ h.stage }}: {{ h.title }}. {{ h.text }}{% endfor %}
+
+## What I bring
+{% for b in p.bring %}
+- {{ b.skill }}: {{ b.metric }} {{ b.detail }}{% endfor %}
+
+## Education
+
+- PhD in Biomedical Sciences (Microbiology and Immunology), KU Leuven, 2017-2021 (Marie Skłodowska-Curie ITN)
+- MSc in Bioinformatics for Health Sciences, Universitat Pompeu Fabra and Universitat de Barcelona, 2015-2017
+- BSc in Genetics, Universitat Autònoma de Barcelona, 2011-2015
+- MBA, EAE Business School, 2025-2026
+
+## Profiles and contact
+{% for l in p.links %}
+- {{ l.title }}: {{ l.url | replace: "mailto:", "" }}{% endfor %}
