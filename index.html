@@ -12,44 +12,41 @@ redirect_from:
 {%- assign p = site.data.profile -%}
 <div class="banner" aria-hidden="true" style="background-image:url('{{ p.banner | relative_url }}')"></div>
 
-<main class="page">
-  <header class="intro">
-    <img class="photo" src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" width="140" height="140">
-    <h1><span class="name">{{ p.name }}</span>{% if p.postnominals %}<span class="post"><span class="sep">, </span>{{ p.postnominals }}</span>{% endif %}</h1>
+<div class="layout">
+  <header class="profile">
+    <img class="photo" src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" width="160" height="160">
+    <h1><span class="name">{{ p.name }}</span>{% if p.postnominals %}<span class="post">{{ p.postnominals }}</span>{% endif %}</h1>
     <p class="headline">{{ p.headline }}</p>
-    <p class="meta">{{ p.role }} <span aria-hidden="true">·</span> {{ p.location }}</p>
+    <p class="meta">{{ p.role }}<br>{{ p.location }}</p>
+    <nav class="icons" aria-label="Profiles and contact">
+      {% for l in p.links %}
+      <a href="{{ l.url }}" title="{{ l.title }}" aria-label="{{ l.title }}"{% unless l.url contains 'mailto:' %} rel="me noopener"{% endunless %}>{{ l.badge | escape }}</a>
+      {% endfor %}
+    </nav>
   </header>
 
-  <section aria-labelledby="who">
-    <h2 id="who">Who I am</h2>
-    <p>{{ p.summary }}</p>
-  </section>
+  <main class="content">
+    <section aria-labelledby="stand">
+      <h2 id="stand">Where I stand</h2>
+      <p class="lead">{{ p.standing }}</p>
+      <ol class="chain">
+        {% for h in p.hats %}<li><span class="stage">{{ forloop.index }} · {{ h.stage }}</span><strong>{{ h.title }}</strong><span class="desc">{{ h.text }}</span></li>{% endfor %}
+      </ol>
+    </section>
 
-  <section aria-labelledby="offer">
-    <h2 id="offer">What I bring</h2>
-    <ul class="chips">{% for o in p.offer %}<li>{{ o }}</li>{% endfor %}</ul>
-  </section>
+    <section aria-labelledby="bring">
+      <h2 id="bring">What I bring</h2>
+      <ul class="bring">
+        {% for b in p.bring %}
+        <li>
+          <span class="skill">{{ b.skill }}</span>
+          <strong class="metric">{{ b.metric }}</strong>
+          <span class="detail">{{ b.detail }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
 
-  <section aria-labelledby="stand">
-    <h2 id="stand">Where I stand</h2>
-    <p>{{ p.standing }}</p>
-    <ol class="chain">
-      {% for h in p.hats %}<li><span class="stage">{{ forloop.index }} · {{ h.stage }}</span><strong>{{ h.title }}</strong><span class="desc">{{ h.text }}</span></li>{% endfor %}
-    </ol>
-    <ul class="stats">
-      {% for s in p.stats %}<li><strong>{{ s.value }}</strong><span>{{ s.label }}</span></li>{% endfor %}
-    </ul>
-  </section>
-
-  <nav class="links" aria-label="Profiles and contact">
-    {% for l in p.links %}
-    <a class="link" href="{{ l.url | relative_url }}"{% unless l.url contains 'mailto:' %} rel="me noopener"{% endunless %}>
-      <span class="badge" aria-hidden="true">{{ l.badge | escape }}</span>
-      <span class="text"><strong>{{ l.title }}</strong><span>{{ l.sub }}</span></span>
-      <span class="arrow" aria-hidden="true">→</span>
-    </a>
-    {% endfor %}
-  </nav>
-
-  <footer>© {{ site.time | date: "%Y" }} {{ p.name }}</footer>
-</main>
+    <footer>© {{ site.time | date: "%Y" }} {{ p.name }}</footer>
+  </main>
+</div>

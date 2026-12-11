@@ -4,38 +4,32 @@
 
 name: "Joan Martí-Carreras"
 postnominals: "PhD, MBA"   # MBA: show only once the degree is awarded
-headline: "Molecular diagnostics, genomics and bioinformatics · R&D and innovation in life sciences"
+headline: "Molecular diagnostics, genomics and bioinformatics · AI-augmented R&D in life sciences"
 role: "R&D Senior Scientist and Innovation Manager · Nano1Health"
 location: "Barcelona, Spain"
 photo: "/images/profile.jpg"
 banner: "/images/banner.jpg"
 
-summary: >-
-  Scientist and bioinformatician (PhD in microbiology, MSc in bioinformatics) working with
-  nucleic acid-based technologies: NGS, qPCR, microbial and viral genomics, microbiome and
-  antimicrobial resistance. I combine R&D with project management and business development.
-
-offer:
-  - "qPCR assay design and molecular diagnostics"
-  - "NGS (Illumina, Oxford Nanopore)"
-  - "Microbial and viral genomics, microbiome, AMR"
-  - "Production bioinformatics (Nextflow, AWS, HPC)"
-  - "Machine learning and LLM-based automation"
-  - "R&D project management and product translation"
-  - "Licensing, due diligence and business development"
+links:
+  - { badge: "@", title: "Email", url: "mailto:joan.marti.carreras@gmail.com" }
+  - { badge: "in", title: "LinkedIn", url: "https://www.linkedin.com/in/joan-mart%C3%AD-i-carreras-0664ab108/" }
+  - { badge: "GS", title: "Google Scholar", url: "https://scholar.google.com/citations?user=y2Bc4VUAAAAJ" }
+  - { badge: "iD", title: "ORCID", url: "https://orcid.org/0000-0002-0005-9761" }
+  - { badge: "</>", title: "GitHub", url: "https://github.com/joanmarticarreras" }
 
 standing: >-
-  I work at the interface between science and business in the life sciences value chain,
-  taking nucleic acid-based technologies from the lab and the data to products, client
-  projects and deals. Depending on the project, I wear one or several of these hats:
+  Scientist and bioinformatician (PhD in microbiology) working where science and business
+  meet in the life sciences value chain. I take nucleic acid-based technologies from the
+  lab and the data to products, client projects and deals, with AI tools built into my
+  daily work. Depending on the project, I wear one or several of these hats:
 
 hats:
   - stage: "Lab"
     title: "Scientist"
-    text: "Design of NGS and qPCR applications and the genomics behind them."
-  - stage: "Data"
-    title: "Bioinformatician"
-    text: "Pipelines, cloud infrastructure and ML/AI tools that turn data into results."
+    text: "qPCR and NGS applications for diagnostics, microbial and viral genomics, microbiome and AMR."
+  - stage: "Data & AI"
+    title: "Bioinformatician and AI practitioner"
+    text: "Pipelines, cloud infrastructure, machine learning classifiers and LLM agents that turn data into results."
   - stage: "Product"
     title: "Innovation and project manager"
     text: "Scoping, budgeting and delivery of R&D projects; translation of biomarkers into products."
@@ -43,14 +37,23 @@ hats:
     title: "Business developer and evaluator"
     text: "Technology scouting, licensing negotiation and assessment of biotech assets for investors."
 
-stats:
-  - { value: "25+", label: "client R&D projects delivered" }
-  - { value: "3", label: "diagnostic biomarker sets (1 licensed)" }
-  - { value: "12+", label: "years in research" }   # since 02/2014
-
-links:
-  - { badge: "@", title: "Email", sub: "joan.marti.carreras@gmail.com", url: "mailto:joan.marti.carreras@gmail.com" }
-  - { badge: "in", title: "LinkedIn", sub: "Experience and contact", url: "https://www.linkedin.com/in/joan-mart%C3%AD-i-carreras-0664ab108/" }
-  - { badge: "GS", title: "Google Scholar", sub: "Publications and citations", url: "https://scholar.google.com/citations?user=y2Bc4VUAAAAJ" }
-  - { badge: "iD", title: "ORCID", sub: "0000-0002-0005-9761", url: "https://orcid.org/0000-0002-0005-9761" }
-  - { badge: "</>", title: "GitHub", sub: "Code and tools", url: "https://github.com/joanmarticarreras" }
+# Each card: a skill and the figure that backs it.
+bring:
+  - skill: "qPCR assay design and molecular diagnostics"
+    metric: "3"
+    detail: "diagnostic biomarker sets (1 licensed, 1 in early-market validation)"
+  - skill: "NGS and genomics (Illumina, Oxford Nanopore)"
+    metric: ">7,000"
+    detail: "SARS-CoV-2 genomes in Belgian genomic surveillance"
+  - skill: "Bioinformatics infrastructure (Nextflow, AWS, HPC)"
+    metric: "5"
+    detail: "production pipelines and 1 private HPC-cloud environment"
+  - skill: "Applied AI (LLM agents, ML classifiers)"
+    metric: "Daily"
+    detail: "LLM agent workflows for scouting, reporting and quality review"
+  - skill: "R&D project delivery and process improvement"
+    metric: "25+"
+    detail: "client R&D projects; service workflow at −46% lead time"
+  - skill: "Licensing, due diligence and business development"
+    metric: "3"
+    detail: "biotech companies assessed for an investment platform"
