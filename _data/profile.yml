@@ -3,6 +3,7 @@
 # Strategy, Business Development) shared on 11/12/2026.
 
 name: "Joan Martí-Carreras"
+postnominals: "PhD, MBA"   # MBA: show only once the degree is awarded
 headline: "Molecular diagnostics, genomics and bioinformatics · R&D and innovation in life sciences"
 role: "R&D Senior Scientist and Innovation Manager · Nano1Health"
 location: "Barcelona, Spain"
@@ -12,11 +13,11 @@ banner: "/images/banner.jpg"
 summary: >-
   Scientist and bioinformatician (PhD in microbiology, MSc in bioinformatics) working with
   nucleic acid-based technologies: NGS, qPCR, microbial and viral genomics, microbiome and
-  antimicrobial resistance. I combine R&D with project management and business development,
-  and I am completing an MBA at EAE Business School.
+  antimicrobial resistance. I combine R&D with project management and business development.
 
 offer:
-  - "NGS (Illumina, Nanopore) and qPCR assay design"
+  - "qPCR assay design and molecular diagnostics"
+  - "NGS (Illumina, Oxford Nanopore)"
   - "Microbial and viral genomics, microbiome, AMR"
   - "Production bioinformatics (Nextflow, AWS, HPC)"
   - "Machine learning and LLM-based automation"

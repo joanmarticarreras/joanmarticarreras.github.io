@@ -21,6 +21,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": {{ p.name | jsonify }},
+    "honorificSuffix": {{ p.postnominals | jsonify }},
     "jobTitle": {{ p.role | jsonify }},
     "description": {{ site.description | jsonify }},
     "url": {{ site.url | jsonify }},
