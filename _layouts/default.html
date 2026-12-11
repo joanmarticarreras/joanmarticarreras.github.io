@@ -10,6 +10,10 @@
   <meta property="og:type" content="profile">
   <meta property="og:title" content="{{ site.title }}, {{ p.postnominals }}">
   <meta name="author" content="{{ p.name }}">
+  {%- if site.google_site_verification != "" and site.google_site_verification %}
+  <meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
+  {%- if site.bing_site_verification != "" and site.bing_site_verification %}
+  <meta name="msvalidate.01" content="{{ site.bing_site_verification }}">{% endif %}
   <meta property="og:description" content="{{ site.description }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ p.photo | absolute_url }}">

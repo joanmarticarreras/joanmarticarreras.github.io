@@ -5,6 +5,10 @@ url: "https://joanmarticarreras.github.io"
 baseurl: ""
 lang: en
 
+# Search engine verification codes (HTML tag method). Paste only the content="..." value.
+google_site_verification: ""
+bing_site_verification: ""
+
 plugins:
   - jekyll-sitemap
   - jekyll-redirect-from
