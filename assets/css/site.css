@@ -119,7 +119,7 @@ h2 {
   border: 1px solid var(--line);
   border-radius: var(--radius);
 }
-.skill { font-weight: 700; font-size: .92rem; line-height: 1.35; min-height: 4.05em; }
+.skill { font-weight: 700; font-size: .92rem; line-height: 1.35; min-height: 2.7em; }
 .metric { font-size: 1.7rem; color: var(--accent); margin-top: .6rem; line-height: 1.1; }
 .detail { font-size: .85rem; color: var(--muted); line-height: 1.4; margin-top: .25rem; }
 

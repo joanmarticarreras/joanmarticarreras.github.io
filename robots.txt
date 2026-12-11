@@ -1,0 +1,9 @@
+---
+layout: null
+sitemap: false
+---
+# Everyone, including AI search and assistant crawlers, may read this site.
+User-agent: *
+Allow: /
+
+Sitemap: {{ "/sitemap.xml" | absolute_url }}
