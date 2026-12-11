@@ -26,7 +26,7 @@ redirect_from:
   </section>
 
   <section aria-labelledby="offer">
-    <h2 id="offer">What I offer</h2>
+    <h2 id="offer">What I bring</h2>
     <ul class="chips">{% for o in p.offer %}<li>{{ o }}</li>{% endfor %}</ul>
   </section>
 
@@ -40,7 +40,7 @@ redirect_from:
 
   <nav class="links" aria-label="Profiles and contact">
     {% for l in p.links %}
-    <a class="link" href="{{ l.url | relative_url }}"{% unless l.url contains 'mailto:' or l.url contains '/files/' %} rel="me noopener"{% endunless %}>
+    <a class="link" href="{{ l.url | relative_url }}"{% unless l.url contains 'mailto:' %} rel="me noopener"{% endunless %}>
       <span class="badge" aria-hidden="true">{{ l.badge | escape }}</span>
       <span class="text"><strong>{{ l.title }}</strong><span>{{ l.sub }}</span></span>
       <span class="arrow" aria-hidden="true">→</span>

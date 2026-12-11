@@ -1,39 +1,42 @@
 # All the content of the page lives here. Edit this file to update the site.
+# Source for titles, dates and figures: the three CVs (Technical, Operations and
+# Strategy, Business Development) shared on 11/12/2026.
 
 name: "Joan Martí-Carreras"
-headline: "Genomic sequencing applications, bioinformatics and molecular diagnostics"
-role: "Senior Scientist · Nano1Health"   # TODO confirm exact title
-location: "Barcelona, Spain"            # TODO confirm
+headline: "Molecular diagnostics, genomics and bioinformatics · R&D and innovation in life sciences"
+role: "R&D Senior Scientist and Innovation Manager · Nano1Health"
+location: "Barcelona, Spain"
 photo: "/images/profile.jpg"
 banner: "/images/banner.jpg"
 
 summary: >-
-  Scientist and bioinformatician working where sequencing, diagnostics and business
-  meet. At Nano1Health I design sequencing-based applications, mainly for veterinary
-  diagnostics and for biotech, pharma, food and cosmetics companies.
+  Scientist and bioinformatician (PhD in microbiology, MSc in bioinformatics) working with
+  nucleic acid-based technologies: NGS, qPCR, microbial and viral genomics, microbiome and
+  antimicrobial resistance. I combine R&D with project management and business development,
+  and I am completing an MBA at EAE Business School.
 
 offer:
-  - "Sequencing application design (NGS, Nanopore)"
-  - "qPCR and molecular diagnostic assays"
-  - "Bioinformatics pipelines and data analysis"
-  - "From R&D to client projects and products"
+  - "NGS (Illumina, Nanopore) and qPCR assay design"
+  - "Microbial and viral genomics, microbiome, AMR"
+  - "Production bioinformatics (Nextflow, AWS, HPC)"
+  - "Machine learning and LLM-based automation"
+  - "R&D project management and product translation"
+  - "Licensing, due diligence and business development"
 
 standing: >-
-  Between the lab, bioinformatics and business development in a genomics diagnostics
-  company, with an academic background in virology (PhD, KU Leuven) and an MBA in progress.
+  Senior scientist and innovation manager in veterinary diagnostics and genomics, panel
+  expert for the investment platform Capital Cell, and formerly part of the team behind
+  Belgium's SARS-CoV-2 sequencing reference laboratory (KU Leuven).
 
-# Source for the article count: PubMed, "Martí-Carreras J[Author]", 09/12/2026
-# (26 records, 1 erratum excluded).
 stats:
-  - { value: "25", label: "peer-reviewed articles" }
-  - { value: "12+", label: "years in genomics research" }   # research since 02/2014 (2021 CV)
-  - { value: "5", label: "industry sectors served" }
+  - { value: "29", label: "peer-reviewed articles" }
+  - { value: "25+", label: "client R&D projects delivered" }
+  - { value: "3", label: "diagnostic biomarker sets (1 licensed)" }
+  - { value: "12+", label: "years in research" }   # since 02/2014
 
 links:
   - { badge: "@", title: "Email", sub: "joan.marti.carreras@gmail.com", url: "mailto:joan.marti.carreras@gmail.com" }
   - { badge: "in", title: "LinkedIn", sub: "Experience and contact", url: "https://www.linkedin.com/in/joan-mart%C3%AD-i-carreras-0664ab108/" }
-  - { badge: "CV", title: "Curriculum vitae", sub: "Download (PDF)", url: "/files/joan_marti_carreras_buisness_cv.pdf" }   # TODO replace with updated CV
   - { badge: "GS", title: "Google Scholar", sub: "Publications and citations", url: "https://scholar.google.com/citations?user=y2Bc4VUAAAAJ" }
   - { badge: "iD", title: "ORCID", sub: "0000-0002-0005-9761", url: "https://orcid.org/0000-0002-0005-9761" }
   - { badge: "</>", title: "GitHub", sub: "Code and tools", url: "https://github.com/joanmarticarreras" }
-  - { badge: "N1", title: "Nano1Health", sub: "Company website", url: "https://nano1health.com" }   # TODO confirm URL

@@ -76,7 +76,7 @@ section p { margin: 0; }
 
 .stats {
   list-style: none; padding: 0; margin: 1rem 0 0;
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: .75rem;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem;
 }
 .stats li {
   background: var(--card);
@@ -125,7 +125,7 @@ footer { text-align: center; color: var(--muted); font-size: .8rem; margin-top: 
 
 .notfound { padding: 6rem 1.25rem; text-align: center; }
 
-@media (max-width: 420px) {
-  .stats strong { font-size: 1.25rem; }
+@media (max-width: 520px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { .link { transition: none; } }
