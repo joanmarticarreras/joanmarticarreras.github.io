@@ -51,6 +51,15 @@ section, footer .inner { padding: 2.75rem 0; border-top: 1px solid var(--line); 
 .muted { color: var(--muted); }
 .small { font-size: .85rem; }
 
+/* Banner */
+.banner {
+  height: clamp(160px, 28vw, 320px);
+  background: #0b0d14 center 70% / cover no-repeat;
+}
+.hero.has-banner { padding-top: 0; align-items: flex-start; }
+.hero.has-banner > div { padding-top: 1.5rem; }
+.hero.has-banner .photo { margin-top: -80px; border-color: var(--bg); box-shadow: 0 4px 18px rgba(0,0,0,.25); }
+
 /* Hero */
 .hero {
   display: flex;
@@ -139,6 +148,9 @@ section, footer .inner { padding: 2.75rem 0; border-top: 1px solid var(--line); 
 @media (max-width: 680px) {
   .hero { flex-direction: column; align-items: flex-start; padding-top: 2.5rem; }
   .photo { width: 120px; height: 120px; }
+  .hero.has-banner .photo { margin-top: -60px; }
+  .hero.has-banner { padding-top: 0; }
+  .hero.has-banner > div { padding-top: 0; }
   .two-col { grid-template-columns: 1fr; gap: 0; }
   .two-col > div + div { margin-top: 2rem; }
 }

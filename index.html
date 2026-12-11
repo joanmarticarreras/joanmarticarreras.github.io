@@ -10,7 +10,8 @@ redirect_from:
   - /teaching/
 ---
 {%- assign p = site.data.profile -%}
-<header class="hero wrap">
+{% if p.banner %}<div class="banner" aria-hidden="true" style="background-image:url('{{ p.banner | relative_url }}')"></div>{% endif %}
+<header class="hero wrap{% if p.banner %} has-banner{% endif %}">
   <img class="photo" src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" width="160" height="160">
   <div>
     <h1>{{ p.name }}</h1>

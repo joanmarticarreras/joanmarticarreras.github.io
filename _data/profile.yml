@@ -8,7 +8,8 @@ headline: "Genomic sequencing applications, bioinformatics and molecular diagnos
 role: "Senior Scientist · Nano1Health"   # TODO confirm exact title
 role_url: "https://nano1health.com"     # TODO confirm company URL
 location: "Barcelona area, Spain"        # TODO confirm
-photo: "/images/profile.png"            # TODO replace with a recent headshot (square, ≥ 600 px)
+photo: "/images/profile.jpg"
+banner: "/images/banner.jpg"
 
 cv:
   label: "CV (PDF)"
