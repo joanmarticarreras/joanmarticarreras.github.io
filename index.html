@@ -10,87 +10,43 @@ redirect_from:
   - /teaching/
 ---
 {%- assign p = site.data.profile -%}
-{% if p.banner %}<div class="banner" aria-hidden="true" style="background-image:url('{{ p.banner | relative_url }}')"></div>{% endif %}
-<header class="hero wrap{% if p.banner %} has-banner{% endif %}">
-  <img class="photo" src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" width="160" height="160">
-  <div>
+<div class="banner" aria-hidden="true" style="background-image:url('{{ p.banner | relative_url }}')"></div>
+
+<main class="page">
+  <header class="intro">
+    <img class="photo" src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" width="140" height="140">
     <h1>{{ p.name }}</h1>
     <p class="headline">{{ p.headline }}</p>
-    <p class="meta">
-      {% if p.role_url %}<a href="{{ p.role_url }}">{{ p.role }}</a>{% else %}{{ p.role }}{% endif %}
-      <span aria-hidden="true">·</span> {{ p.location }}
-    </p>
-    <p class="actions">
-      <a class="btn primary" href="{{ p.cv.url | relative_url }}">{{ p.cv.label }}</a>
-      <a class="btn" href="#contact">Contact</a>
-    </p>
-  </div>
-</header>
+    <p class="meta">{{ p.role }} <span aria-hidden="true">·</span> {{ p.location }}</p>
+  </header>
 
-<main class="wrap">
-  <section id="about" aria-labelledby="about-h">
-    <h2 id="about-h">About</h2>
-    {% for para in p.about %}<p>{{ para }}</p>{% endfor %}
-    <p class="muted">Languages: {{ p.languages }}</p>
+  <section aria-labelledby="who">
+    <h2 id="who">Who I am</h2>
+    <p>{{ p.summary }}</p>
   </section>
 
-  <section id="expertise" aria-labelledby="expertise-h">
-    <h2 id="expertise-h">What I work on</h2>
-    <ul class="cards">
-      {% for e in p.expertise %}
-      <li class="card"><h3>{{ e.title }}</h3><p>{{ e.text }}</p></li>
-      {% endfor %}
+  <section aria-labelledby="offer">
+    <h2 id="offer">What I offer</h2>
+    <ul class="chips">{% for o in p.offer %}<li>{{ o }}</li>{% endfor %}</ul>
+  </section>
+
+  <section aria-labelledby="stand">
+    <h2 id="stand">Where I stand</h2>
+    <p>{{ p.standing }}</p>
+    <ul class="stats">
+      {% for s in p.stats %}<li><strong>{{ s.value }}</strong><span>{{ s.label }}</span></li>{% endfor %}
     </ul>
   </section>
 
-  <section id="highlights" aria-labelledby="highlights-h">
-    <h2 id="highlights-h">Selected results</h2>
-    <ul class="list">
-      {% for h in p.highlights %}<li{% if h.todo %} class="todo"{% endif %}>{{ h.text }}</li>{% endfor %}
-    </ul>
-  </section>
+  <nav class="links" aria-label="Profiles and contact">
+    {% for l in p.links %}
+    <a class="link" href="{{ l.url | relative_url }}"{% unless l.url contains 'mailto:' or l.url contains '/files/' %} rel="me noopener"{% endunless %}>
+      <span class="badge" aria-hidden="true">{{ l.badge | escape }}</span>
+      <span class="text"><strong>{{ l.title }}</strong><span>{{ l.sub }}</span></span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    {% endfor %}
+  </nav>
 
-  <section id="experience" aria-labelledby="experience-h" class="two-col">
-    <div>
-      <h2 id="experience-h">Experience</h2>
-      <ol class="timeline">
-        {% for x in p.experience %}
-        <li{% if x.todo %} class="todo"{% endif %}><span class="period">{{ x.period }}</span><strong>{{ x.title }}</strong><span>{{ x.org }}</span></li>
-        {% endfor %}
-      </ol>
-    </div>
-    <div>
-      <h2>Education</h2>
-      <ol class="timeline">
-        {% for x in p.education %}
-        <li{% if x.todo %} class="todo"{% endif %}><span class="period">{{ x.period }}</span><strong>{{ x.title }}</strong><span>{{ x.org }}</span></li>
-        {% endfor %}
-      </ol>
-    </div>
-  </section>
-
-  <section id="publications" aria-labelledby="publications-h">
-    <h2 id="publications-h">Selected publications</h2>
-    <p class="muted">{{ p.publications_summary }} Full list on
-      {% for l in p.links %}{% if l.label == "ORCID" or l.label == "Google Scholar" %}<a href="{{ l.url }}">{{ l.label }}</a>{% if l.label == "ORCID" %} and {% endif %}{% endif %}{% endfor %}.</p>
-    <ol class="pubs">
-      {% for pub in p.publications %}
-      <li>
-        <a href="https://doi.org/{{ pub.doi }}">{{ pub.title }}</a>
-        <span class="muted"><em>{{ pub.journal }}</em>, {{ pub.year }}{% if pub.first_author %} · first author{% endif %}</span>
-      </li>
-      {% endfor %}
-    </ol>
-  </section>
+  <footer>© {{ site.time | date: "%Y" }} {{ p.name }}</footer>
 </main>
-
-<footer id="contact" class="wrap">
-  <div class="inner">
-  <h2>Contact</h2>
-  <p class="links">
-    <a href="mailto:{{ p.email }}">{{ p.email }}</a>
-    {% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}
-  </p>
-  <p class="muted small">© {{ site.time | date: "%Y" }} {{ p.name }}</p>
-  </div>
-</footer>

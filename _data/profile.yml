@@ -1,125 +1,39 @@
 # All the content of the page lives here. Edit this file to update the site.
-# Entries with `todo: true` are placeholders: they are shown with a dashed
-# outline so they are easy to spot. Fill them in (or delete them) and remove
-# the `todo` flag before merging.
 
 name: "Joan Martí-Carreras"
 headline: "Genomic sequencing applications, bioinformatics and molecular diagnostics"
 role: "Senior Scientist · Nano1Health"   # TODO confirm exact title
-role_url: "https://nano1health.com"     # TODO confirm company URL
-location: "Barcelona area, Spain"        # TODO confirm
+location: "Barcelona, Spain"            # TODO confirm
 photo: "/images/profile.jpg"
 banner: "/images/banner.jpg"
 
-cv:
-  label: "CV (PDF)"
-  url: "/files/joan_marti_carreras_buisness_cv.pdf"   # TODO upload an updated CV (current one is from 2021)
+summary: >-
+  Scientist and bioinformatician working where sequencing, diagnostics and business
+  meet. At Nano1Health I design sequencing-based applications, mainly for veterinary
+  diagnostics and for biotech, pharma, food and cosmetics companies.
+
+offer:
+  - "Sequencing application design (NGS, Nanopore)"
+  - "qPCR and molecular diagnostic assays"
+  - "Bioinformatics pipelines and data analysis"
+  - "From R&D to client projects and products"
+
+standing: >-
+  Between the lab, bioinformatics and business development in a genomics diagnostics
+  company, with an academic background in virology (PhD, KU Leuven) and an MBA in progress.
+
+# Source for the article count: PubMed, "Martí-Carreras J[Author]", 09/12/2026
+# (26 records, 1 erratum excluded).
+stats:
+  - { value: "25", label: "peer-reviewed articles" }
+  - { value: "12+", label: "years in genomics research" }   # research since 02/2014 (2021 CV)
+  - { value: "5", label: "industry sectors served" }
 
 links:
-  - { label: "LinkedIn", url: "https://www.linkedin.com/in/joan-mart%C3%AD-i-carreras-0664ab108/" }
-  - { label: "ORCID", url: "https://orcid.org/0000-0002-0005-9761" }
-  - { label: "Google Scholar", url: "https://scholar.google.com/citations?user=y2Bc4VUAAAAJ" }
-  - { label: "GitHub", url: "https://github.com/joanmarticarreras" }
-
-email: "joan.marti.carreras@gmail.com"
-
-about:
-  - >-
-    I design sequencing-based applications for diagnostics and industry, from the
-    laboratory protocol and the bioinformatics to how the result is delivered to the
-    end user. At Nano1Health I work mainly on veterinary diagnostics and on projects
-    for biotech, pharma, food and cosmetics companies, combining the scientific and
-    the business development side.
-  - >-
-    I trained in genetics and bioinformatics in Barcelona and did my PhD at the Rega
-    Institute (KU Leuven, Belgium) on long-read sequencing of large DNA virus genomes,
-    where I also took part in the Belgian SARS-CoV-2 genomic surveillance. I am
-    currently studying an MBA.
-languages: "Catalan · Spanish · English"
-
-expertise:
-  - title: "Sequencing applications"
-    text: "Design of NGS and Nanopore workflows for pathogen identification, typing, drug-resistance markers and microbiome profiling."
-  - title: "Molecular diagnostics"
-    text: "qPCR assay design and in silico verification, from target selection in public genomes to validation on clinical samples."
-  - title: "Bioinformatics"
-    text: "Reproducible pipelines (Nextflow, Snakemake, Docker, Singularity), genome assembly, phylogenetics and data analysis in Python and R."
-  - title: "Infectious diseases and One Health"
-    text: "Virology and parasitology: genomic surveillance, virus discovery and antimicrobial and antiparasitic resistance."
-  - title: "From R&D to market"
-    text: "Scoping new applications with clients, technical proposals and project follow-up across veterinary, biotech, pharma, food and cosmetics."
-
-highlights:
-  - text: "Nanopore-based identification of epidemiology, drug-resistance and pathogenicity biomarkers in <em>Leishmania infantum</em> (2022), and direct qPCR detection of resistance biomarkers in clinical samples from dogs (2026)."
-  - text: "Part of the KU Leuven team in the Belgian SARS-CoV-2 genomic surveillance; co-author of the report of the first B.1.1.529 (Omicron) virus detected in Europe (2022)."
-  - text: "Developer of BKTyper, a free online genotyping tool for BK polyomavirus (2020)."
-  - text: "Participant in two NCBI virus discovery hackathons; first author of the resulting FIVE index paper (2020)."
-  - text: "[Quantified result at Nano1Health, e.g. number of applications or assays launched, clients or sectors served]"
-    todo: true
-  - text: "[Project, grant or partnership you led or co-led]"
-    todo: true
-
-experience:
-  - period: "[YYYY] – present"
-    title: "[Senior Scientist / Bioinformatician / Business Development]"
-    org: "Nano1Health, Bellaterra (Barcelona)"
-    todo: true
-  - period: "2017 – [YYYY]"
-    title: "PhD researcher, Marie Skłodowska-Curie Early-Stage Researcher (HONOURs ITN)"
-    org: "Rega Institute, KU Leuven (Belgium)"
-    todo: true
-  - period: "2016 – 2017"
-    title: "Research assistant, master thesis"
-    org: "Institut de Ciències del Mar (ICM-CSIC), Barcelona"
-  - period: "2014 – 2015"
-    title: "Undergraduate research trainee"
-    org: "Universitat Autònoma de Barcelona"
-
-education:
-  - period: "[YYYY] – present"
-    title: "MBA"
-    org: "[School]"
-    todo: true
-  - period: "2017 – [YYYY]"
-    title: "PhD in Biomedical Sciences"
-    org: "KU Leuven (Belgium)"
-    todo: true
-  - period: "2015 – 2017"
-    title: "MSc in Bioinformatics for Health Sciences"
-    org: "Universitat Pompeu Fabra & Universitat de Barcelona"
-  - period: "2011 – 2015"
-    title: "BSc in Genetics"
-    org: "Universitat Autònoma de Barcelona"
-
-# Source: PubMed, query "Martí-Carreras J[Author]", 09/12/2026.
-# 26 records, of which 1 is an erratum → 25 articles; 6 as first author.
-publications_summary: "25 peer-reviewed articles indexed in PubMed (2019–2026), 6 as first author."
-publications:
-  - title: "Direct quantitative PCR detects genetic biomarkers of antileishmanial drug resistance in clinical samples from dogs with leishmaniosis"
-    journal: "BMC Veterinary Research"
-    year: 2026
-    doi: "10.1186/s12917-026-05686-3"
-  - title: "Effects of meglumine antimoniate and allopurinol treatment on the fecal microbiome profile in dogs with leishmaniosis"
-    journal: "Animal Microbiome"
-    year: 2025
-    doi: "10.1186/s42523-025-00447-3"
-    first_author: true
-  - title: "<em>Leishmania tarentolae</em> and <em>Leishmania infantum</em> in geckos from Mallorca Island, Spain"
-    journal: "International Journal for Parasitology: Parasites and Wildlife"
-    year: 2025
-    doi: "10.1016/j.ijppaw.2025.101138"
-    first_author: true
-  - title: "Real-time genomics for One Health"
-    journal: "Molecular Systems Biology"
-    year: 2023
-    doi: "10.15252/msb.202311686"
-  - title: "Identification of <em>Leishmania infantum</em> epidemiology, drug resistance and pathogenicity biomarkers with Nanopore sequencing"
-    journal: "Microorganisms"
-    year: 2022
-    doi: "10.3390/microorganisms10112256"
-    first_author: true
-  - title: "BKTyper: free online tool for polyoma BK virus VP1 and NCCR typing"
-    journal: "Viruses"
-    year: 2020
-    doi: "10.3390/v12080837"
-    first_author: true
+  - { badge: "@", title: "Email", sub: "joan.marti.carreras@gmail.com", url: "mailto:joan.marti.carreras@gmail.com" }
+  - { badge: "in", title: "LinkedIn", sub: "Experience and contact", url: "https://www.linkedin.com/in/joan-mart%C3%AD-i-carreras-0664ab108/" }
+  - { badge: "CV", title: "Curriculum vitae", sub: "Download (PDF)", url: "/files/joan_marti_carreras_buisness_cv.pdf" }   # TODO replace with updated CV
+  - { badge: "GS", title: "Google Scholar", sub: "Publications and citations", url: "https://scholar.google.com/citations?user=y2Bc4VUAAAAJ" }
+  - { badge: "iD", title: "ORCID", sub: "0000-0002-0005-9761", url: "https://orcid.org/0000-0002-0005-9761" }
+  - { badge: "</>", title: "GitHub", sub: "Code and tools", url: "https://github.com/joanmarticarreras" }
+  - { badge: "N1", title: "Nano1Health", sub: "Company website", url: "https://nano1health.com" }   # TODO confirm URL
