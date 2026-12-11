@@ -5,9 +5,9 @@ sitemap: false
 {%- assign p = site.data.profile -%}
 # {{ p.name }}, {{ p.postnominals }}
 
-> {{ p.job_title }} at {{ p.employer }} ({{ p.location }}). {{ site.tagline }}.
+> {{ p.job_title }} at {{ p.employer }} ({{ p.location }}). {{ site.tagline }}: business development, R&D projects, operations and AI, built on a scientific background in molecular diagnostics (qPCR, NGS), genomics and bioinformatics.
 
-Also written as: {{ p.alternate_names | join: "; " }}.
+Also written as: {{ p.alternate_names | join: "; " }}. Website: {{ site.url }}
 
 ## Where I stand
 
@@ -19,12 +19,30 @@ Also written as: {{ p.alternate_names | join: "; " }}.
 {% for b in p.bring %}
 - {{ b.skill }}: {{ b.metric }} {{ b.detail }}{% endfor %}
 
+## Areas of expertise
+{% for e in p.expertise %}
+- {{ e.area }}: {{ e.items }}{% endfor %}
+
+Sectors: {{ p.sectors }}.
+
+Application areas: {{ p.applications }}.
+
+## Selected publications
+{% for pub in p.publications %}
+- {{ pub.title }}. {{ pub.journal }}, {{ pub.year }}. https://doi.org/{{ pub.doi }}{% endfor %}
+
+Full list: Google Scholar and ORCID (links below).
+
 ## Education
 
 - PhD in Biomedical Sciences (Microbiology and Immunology), KU Leuven, 2017-2021 (Marie Skłodowska-Curie ITN)
 - MSc in Bioinformatics for Health Sciences, Universitat Pompeu Fabra and Universitat de Barcelona, 2015-2017
 - BSc in Genetics, Universitat Autònoma de Barcelona, 2011-2015
 - MBA, EAE Business School, 2025-2026
+
+## Languages and location
+
+Catalan and Spanish (native), English (C1+). Based in Barcelona, Spain; works with EU and international partners.
 
 ## Profiles and contact
 {% for l in p.links %}
