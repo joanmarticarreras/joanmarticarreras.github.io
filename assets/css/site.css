@@ -34,7 +34,7 @@ h1, h2 { line-height: 1.2; margin: 0; }
 
 .banner {
   height: clamp(200px, 30vw, 400px);
-  background: #2a2326 center 55% / cover no-repeat;
+  background: #eef3f7 center / cover no-repeat;
 }
 
 /* Two columns on desktop: profile card left, content right */
@@ -139,7 +139,7 @@ footer { color: var(--muted); font-size: .8rem; margin-top: 3rem; }
   .banner { height: clamp(170px, 45vw, 240px); }
   .layout { display: block; padding: 0 1.25rem 2.5rem; }
   .profile { position: static; text-align: center; }
-  .photo { width: 140px; height: 140px; margin-top: -70px; }
+  .photo { width: 140px; height: 140px; margin-top: -32px; }
   .icons { justify-content: center; }
   .name { font-size: clamp(1.6rem, 7vw, 2rem); }
   .chain { grid-template-columns: 1fr; }

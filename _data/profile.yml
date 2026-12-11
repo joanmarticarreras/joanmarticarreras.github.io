@@ -17,7 +17,7 @@ banner: "/images/banner.jpg"
 
 links:
   - { badge: "@", title: "Email", url: "mailto:joan.marti.carreras@gmail.com" }
-  - { badge: "in", title: "LinkedIn", url: "https://www.linkedin.com/in/joan-mart%C3%AD-i-carreras-0664ab108/" }
+  - { badge: "in", title: "LinkedIn", url: "https://www.linkedin.com/in/joanmarticarreras/" }
   - { badge: "GS", title: "Google Scholar", url: "https://scholar.google.com/citations?user=y2Bc4VUAAAAJ" }
   - { badge: "iD", title: "ORCID", url: "https://orcid.org/0000-0002-0005-9761" }
   - { badge: "</>", title: "GitHub", url: "https://github.com/joanmarticarreras" }
