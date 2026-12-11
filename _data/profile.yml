@@ -1,0 +1,56 @@
+# All the content of the page lives here. Edit this file to update the site.
+# Source for titles, dates and figures: the three CVs (Technical, Operations and
+# Strategy, Business Development) shared on 11/12/2026.
+
+name: "Joan Martí-Carreras"
+postnominals: "PhD, MBA"   # MBA: show only once the degree is awarded
+headline: "Molecular diagnostics, genomics and bioinformatics · R&D and innovation in life sciences"
+role: "R&D Senior Scientist and Innovation Manager · Nano1Health"
+location: "Barcelona, Spain"
+photo: "/images/profile.jpg"
+banner: "/images/banner.jpg"
+
+summary: >-
+  Scientist and bioinformatician (PhD in microbiology, MSc in bioinformatics) working with
+  nucleic acid-based technologies: NGS, qPCR, microbial and viral genomics, microbiome and
+  antimicrobial resistance. I combine R&D with project management and business development.
+
+offer:
+  - "qPCR assay design and molecular diagnostics"
+  - "NGS (Illumina, Oxford Nanopore)"
+  - "Microbial and viral genomics, microbiome, AMR"
+  - "Production bioinformatics (Nextflow, AWS, HPC)"
+  - "Machine learning and LLM-based automation"
+  - "R&D project management and product translation"
+  - "Licensing, due diligence and business development"
+
+standing: >-
+  I work at the interface between science and business in the life sciences value chain,
+  taking nucleic acid-based technologies from the lab and the data to products, client
+  projects and deals. Depending on the project, I wear one or several of these hats:
+
+hats:
+  - stage: "Lab"
+    title: "Scientist"
+    text: "Design of NGS and qPCR applications and the genomics behind them."
+  - stage: "Data"
+    title: "Bioinformatician"
+    text: "Pipelines, cloud infrastructure and ML/AI tools that turn data into results."
+  - stage: "Product"
+    title: "Innovation and project manager"
+    text: "Scoping, budgeting and delivery of R&D projects; translation of biomarkers into products."
+  - stage: "Market"
+    title: "Business developer and evaluator"
+    text: "Technology scouting, licensing negotiation and assessment of biotech assets for investors."
+
+stats:
+  - { value: "25+", label: "client R&D projects delivered" }
+  - { value: "3", label: "diagnostic biomarker sets (1 licensed)" }
+  - { value: "12+", label: "years in research" }   # since 02/2014
+
+links:
+  - { badge: "@", title: "Email", sub: "joan.marti.carreras@gmail.com", url: "mailto:joan.marti.carreras@gmail.com" }
+  - { badge: "in", title: "LinkedIn", sub: "Experience and contact", url: "https://www.linkedin.com/in/joan-mart%C3%AD-i-carreras-0664ab108/" }
+  - { badge: "GS", title: "Google Scholar", sub: "Publications and citations", url: "https://scholar.google.com/citations?user=y2Bc4VUAAAAJ" }
+  - { badge: "iD", title: "ORCID", sub: "0000-0002-0005-9761", url: "https://orcid.org/0000-0002-0005-9761" }
+  - { badge: "</>", title: "GitHub", sub: "Code and tools", url: "https://github.com/joanmarticarreras" }
